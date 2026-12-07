@@ -1,0 +1,5 @@
+900
+SimpleGoal:bear a testimony|share your testimony on the pulpit every 1st sunday of the month|50|True
+EternalGoal:be endowed|entering higher covenants with Heavenly Father|100
+ChecklistGoal:go to the temple|go to the temple to perform ordinances|150|300|3|3
+EternalGoal:be successful|be successful in both spiritual and temporal|500
